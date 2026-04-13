@@ -1,0 +1,102 @@
+/* content.css — Styles injected into the page by MCQ Solver */
+
+/* ─── Floating Action Button ────────────────────────────────────────────── */
+#mcq-solver-fab {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px 12px 14px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: #fff;
+  border-radius: 50px;
+  box-shadow: 0 4px 24px rgba(79, 70, 229, 0.5), 0 2px 8px rgba(0,0,0,0.3);
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  user-select: none;
+  transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+  backdrop-filter: blur(8px);
+}
+
+#mcq-solver-fab:hover {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 8px 32px rgba(79, 70, 229, 0.65), 0 4px 12px rgba(0,0,0,0.3);
+}
+
+#mcq-solver-fab:active {
+  transform: scale(0.97);
+}
+
+.mcq-fab-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+}
+
+.mcq-fab-label {
+  white-space: nowrap;
+}
+
+.mcq-fab-count {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: #22c55e;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 20px;
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.6);
+}
+
+/* ─── Answer Highlighting ───────────────────────────────────────────────── */
+.mcq-solver-highlight {
+  position: relative;
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.15), rgba(16, 185, 129, 0.1)) !important;
+  border: 2px solid #22c55e !important;
+  border-radius: 8px !important;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2), 0 4px 12px rgba(34, 197, 94, 0.15) !important;
+  transition: all 0.3s ease !important;
+  outline: none !important;
+}
+
+.mcq-solver-wrong {
+  opacity: 0.55 !important;
+  filter: grayscale(0.3) !important;
+  transition: all 0.3s ease !important;
+}
+
+.mcq-solver-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin-left: 8px !important;
+  padding: 2px 8px !important;
+  background: #22c55e !important;
+  color: #fff !important;
+  border-radius: 20px !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif !important;
+  box-shadow: 0 2px 6px rgba(34, 197, 94, 0.4) !important;
+  vertical-align: middle !important;
+  white-space: nowrap !important;
+  animation: mcqBadgeIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+@keyframes mcqBadgeIn {
+  from { opacity: 0; transform: scale(0.5) translateY(4px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
