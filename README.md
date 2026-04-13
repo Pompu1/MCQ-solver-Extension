@@ -17,4 +17,4 @@ Since this extension is currently in development, you can install it locally:
 5. Select the folder containing the extension files.
 
 ## ⚙️ Configuration
-*Note: To use the LLM features, you will need to configure your API keys. (Add instructions here on where the user should place their API key, e.g., in an Options page or a .env file).*
+*Note: To use the LLM features, you will need to configure your API keys. go to groq.com and get a key from there or anywhere else u can find a key idc
